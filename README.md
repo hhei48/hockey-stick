@@ -1,8 +1,9 @@
 # 🏒 Hockey Stick Selector
 A terminal tool that finds your ideal hockey stick specs. 
 
-It's just a tiny project for me to get started with Go and its tech stack.
+It's just a small project for me to get started with Go and its tech stack.
 ![](assets/demo.gif)
+The demo's information is random just in case your are wondering. 
 
 ## Installation (Linux)
 A standalone installer is available for Linux (`x86_64` and `arm64`):
